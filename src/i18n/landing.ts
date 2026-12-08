@@ -147,7 +147,7 @@ export const landingStrings = {
       ],
       free: {
         label: '免费',
-        body: '划词翻译、整页翻译（全文，或仅主内容，跳过菜单等）、自选模型、生词本、译文存档…核心功能，免费。',
+        body: '划词翻译、整页翻译、自选模型、生词本、译文存档…核心功能，免费。',
       },
       paid: {
         label: '一次性订阅',
@@ -351,7 +351,7 @@ export const landingStrings = {
       ],
       free: {
         label: '免費',
-        body: '劃詞翻譯、整頁翻譯（全文，或僅主內容，跳過選單等）、自選模型、生詞本、譯文存檔……核心功能，免費。',
+        body: '劃詞翻譯、整頁翻譯、自選模型、生詞本、譯文存檔……核心功能，免費。',
       },
       paid: {
         label: '一次性訂閱',
@@ -561,7 +561,7 @@ export const landingStrings = {
       ],
       free: {
         label: 'Free',
-        body: 'Selection translation, full-page translation (the whole page, or just the main content, skipping menus and the like), your own models, the notebook, the translation archive… the core features are free.',
+        body: 'Selection translation, full-page translation, your own models, the notebook, the translation archive… the core features are free.',
       },
       paid: {
         label: 'One-time purchase',

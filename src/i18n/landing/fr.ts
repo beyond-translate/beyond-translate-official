@@ -34,7 +34,7 @@ export const landing: LandingStrings = {
     ],
     free: {
       label: 'Gratuit',
-      body: 'Traduction de sélection, traduction de page entière (intégrale, ou seulement le contenu principal, sans les menus et autres), vos propres modèles, carnet de vocabulaire, archive de traductions… les fonctions essentielles sont gratuites.',
+      body: 'Traduction de sélection, traduction de page entière, vos propres modèles, carnet de vocabulaire, archive de traductions… les fonctions essentielles sont gratuites.',
     },
     paid: {
       label: 'Achat unique',

@@ -34,7 +34,7 @@ export const landing: LandingStrings = {
     ],
     free: {
       label: 'Kostenlos',
-      body: 'Auswahlübersetzung, Ganzseitenübersetzung (komplett oder nur der Hauptinhalt, ohne Menüs u. Ä.), eigene Modelle, Vokabelheft, Übersetzungsarchiv … die Kernfunktionen sind kostenlos.',
+      body: 'Auswahlübersetzung, Ganzseitenübersetzung, eigene Modelle, Vokabelheft, Übersetzungsarchiv … die Kernfunktionen sind kostenlos.',
     },
     paid: {
       label: 'Einmalkauf',

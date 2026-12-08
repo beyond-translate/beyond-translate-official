@@ -34,7 +34,7 @@ export const landing: LandingStrings = {
     ],
     free: {
       label: 'Gratis',
-      body: 'Traduzione della selezione, traduzione dell’intera pagina (completa, o solo il contenuto principale, senza menu e simili), modelli a tua scelta, quaderno del vocabolario, archivio delle traduzioni… le funzioni principali sono gratuite.',
+      body: 'Traduzione della selezione, traduzione dell’intera pagina, modelli a tua scelta, quaderno del vocabolario, archivio delle traduzioni… le funzioni principali sono gratuite.',
     },
     paid: {
       label: 'Acquisto una tantum',
