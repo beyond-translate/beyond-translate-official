@@ -4,7 +4,43 @@ export const landing: LandingStrings = {
   eyebrow: 'Seleção e página inteira · Regras por site · Motor próprio',
   status: 'Disponível para Chrome, Edge e Firefox.',
   stores: {
-    label: 'Instale pela loja do seu navegador',
+    label: 'Instalar',
+  },
+  story: {
+    eyebrow: 'Beyond Translate, extensão de tradução para o navegador',
+    title: 'Leia toda a web no seu idioma.',
+    lead: 'Usei muitas extensões de tradução e poucas me serviram de verdade. Algumas cobram extra para conectar um modelo. Outras não separaram fornecedores e serviços de modelos, e obrigam a configurar tudo de novo. Outras viraram aplicativos sociais ou aplicações enormes. Outras se impõem: design manipulador, cadastro ou login obrigatórios… Então não me restou senão criar uma nova extensão: bonita, focada, segura, econômica e gratuita.',
+    points: [
+      {
+        title: 'Conecte qualquer modelo',
+        body: 'Algumas extensões prendem o acesso a modelos atrás de um upgrade. Eu não queria isso.',
+      },
+      {
+        title: 'Uma chave, vários modelos',
+        body: 'Experimente vários modelos de um fornecedor sem reconfigurar o fornecedor nem as credenciais.',
+      },
+      {
+        title: 'Arquivo de traduções',
+        body: 'Documentação técnica, padrões e normas mudam pouco. Ao reabrir, o arquivo de traduções responde e poupa muito tempo e custo.',
+      },
+      {
+        title: 'Silenciosa, sem invadir',
+        body: 'Sem propaganda de serviços, sem cadastro ou login obrigatórios. A interação não invade a página, a interface é limpa e os ajustes são organizados em camadas lógicas.',
+      },
+      {
+        title: 'Privacidade e segurança dos dados em primeiro lugar',
+        body: 'Algumas extensões de tradução pensam como «produto de internet», com recursos sociais, e algumas até vazaram dados. Esta eu projetei com a segurança em primeiro lugar: sem recursos sociais, sem rastreamento por telemetria, com ajustes e dados sempre criptografados.',
+      },
+    ],
+    free: {
+      label: 'Grátis',
+      body: 'Tradução de seleção, tradução de página inteira (completa, ou só o conteúdo principal, sem menus e similares), seus próprios modelos, o caderno, o arquivo de traduções… as funções principais são grátis.',
+    },
+    paid: {
+      label: 'Compra única',
+      body: 'Só duas funções são pagas, por menos do preço de um café:',
+      items: ['Sincronizar ajustes entre dispositivos e navegadores', 'Regras de site «complicadas»'],
+    },
   },
   kickers: {
     features: 'Recursos',
@@ -162,9 +198,9 @@ export const landing: LandingStrings = {
       {
         title: 'Produto',
         links: [
-          { label: 'Recursos', href: '#features' },
-          { label: 'Privacidade', href: '#privacy' },
-          { label: 'Motores', href: '#services' },
+          { label: 'Capturas de tela', href: 'screenshots/' },
+          { label: 'Privacidade', href: 'help/privacy/' },
+          { label: 'Feedback', href: 'https://github.com/beyond-translate/feedback/issues', external: true },
         ],
       },
       {
@@ -177,6 +213,6 @@ export const landing: LandingStrings = {
         ],
       },
     ],
-    legal: '© 2026 Beyond Translate · 译无界. O código-fonte do site é aberto sob a licença MIT.',
+    legal: '© 2026 Beyond Translate · 译无界',
   },
 };

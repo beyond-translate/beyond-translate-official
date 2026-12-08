@@ -25,7 +25,7 @@ const groups = purchaseConfig.enabled
   : copy.footer.groups;
 ---
 
-<div class="bt-site-footer">
+<footer class="not-content bt-site-footer">
   <div class="bt-footer-top">
     <div class="bt-footer-brand">
       <a class="bt-footer-lockup" href={withBase(localeHome(lang))}>
@@ -73,13 +73,58 @@ const groups = purchaseConfig.enabled
   <div class="bt-footer-bottom">
     <span>{copy.footer.legal}</span>
   </div>
-</div>
+</footer>
 
 <style>
+  :global(html:has(.bt-site-footer) body) {
+    overflow-x: clip;
+  }
+
+  :global(html:has(.bt-site-footer) .main-frame),
+  :global(html:has(.bt-site-footer) .main-frame > div),
+  :global(html:has(.bt-site-footer) .main-pane),
+  :global(html:has(.bt-site-footer) main),
+  :global(html:has(.bt-site-footer) .content-panel:has(.bt-site-footer)),
+  :global(html:has(.bt-site-footer) .content-panel:has(.bt-site-footer) > .sl-container) {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+  }
+
+  :global(html:has(.bt-site-footer) .content-panel:has(.bt-site-footer) > .sl-container) {
+    width: 100%;
+  }
+
+  :global(html:has(.bt-site-footer) main) {
+    padding-block-end: 0;
+  }
+
+  :global(html:has(.bt-site-footer) .content-panel:has(.bt-site-footer)) {
+    padding-block-end: 0;
+  }
+
+  :global(html:has(.bt-site-footer) .content-panel:has(.bt-site-footer) > .sl-container > .sl-markdown-content) {
+    margin-block-end: var(--bt-space-section);
+  }
+
   .bt-site-footer {
-    margin-top: var(--bt-space-section);
+    position: relative;
+    margin-top: auto;
+    padding-block: 2.5rem 2rem;
+    background: var(--sl-color-bg-sidebar);
+    box-shadow: 0 0 0 100vmax var(--sl-color-bg-sidebar);
+    clip-path: inset(0 -100vmax);
+    color: var(--bt-ink);
+    font-family: var(--bt-font-sans);
+  }
+
+  .bt-site-footer::before {
+    content: '';
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: -100vmax;
     border-top: 1px solid var(--bt-border);
-    padding-block: 2.5rem 1.5rem;
+    pointer-events: none;
   }
 
   .bt-footer-top {

@@ -1,10 +1,9 @@
 ---
 import LanguageSelect from '@astrojs/starlight/components/LanguageSelect.astro';
-import Search from '@astrojs/starlight/components/Search.astro';
 import SiteTitle from '@astrojs/starlight/components/SiteTitle.astro';
-import SocialIcons from '@astrojs/starlight/components/SocialIcons.astro';
-import ThemeSelect from '@astrojs/starlight/components/ThemeSelect.astro';
+import ThemeSelect from './ThemeSelect.astro';
 
+import HeaderNav from '@/components/HeaderNav.astro';
 import MobileHeaderActions from '@/components/MobileHeaderActions.astro';
 ---
 
@@ -12,13 +11,10 @@ import MobileHeaderActions from '@/components/MobileHeaderActions.astro';
   <div class="title-wrapper sl-flex">
     <SiteTitle />
   </div>
-  <div class="sl-flex print:hidden">
-    <Search />
+  <div class="sl-hidden md:sl-flex print:hidden">
+    <HeaderNav />
   </div>
   <div class="sl-hidden md:sl-flex print:hidden right-group">
-    <div class="sl-flex social-icons">
-      <SocialIcons />
-    </div>
     <ThemeSelect />
     <LanguageSelect />
   </div>
@@ -46,15 +42,9 @@ import MobileHeaderActions from '@/components/MobileHeaderActions.astro';
       min-width: 0;
     }
 
-    .right-group,
-    .social-icons {
+    .right-group {
       gap: 1rem;
       align-items: center;
-    }
-    .social-icons::after {
-      content: '';
-      height: 2rem;
-      border-inline-end: 1px solid var(--sl-color-gray-5);
     }
 
     .bt-mobile-actions-wrapper {
@@ -67,30 +57,9 @@ import MobileHeaderActions from '@/components/MobileHeaderActions.astro';
         display: none;
       }
 
-      :global(:root[data-has-sidebar]) {
-        --__sidebar-pad: calc(2 * var(--sl-nav-pad-x));
-      }
-      :global(:root:not([data-has-toc])) {
-        --__toc-width: 0rem;
-      }
       .header {
-        --__sidebar-width: max(0rem, var(--sl-content-inline-start, 0rem) - var(--sl-nav-pad-x));
-        --__main-column-fr: calc(
-          (
-              100% + var(--__sidebar-pad, 0rem) - var(--__toc-width, var(--sl-sidebar-width)) -
-                (2 * var(--__toc-width, var(--sl-nav-pad-x))) - var(--sl-content-inline-start, 0rem) -
-                var(--sl-content-width)
-            ) /
-            2
-        );
         display: grid;
-        grid-template-columns:
-          /* 1 (site title): runs up until the main content column’s left edge or the width of the title, whichever is the largest */
-          minmax(calc(var(--__sidebar-width) + max(0rem, var(--__main-column-fr) - var(--sl-nav-gap))), auto)
-          /* 2 (search box): all free space that is available. */
-          1fr
-          /* 3 (right items): use the space that these need. */
-          auto;
+        grid-template-columns: auto minmax(0, 1fr) auto;
         align-content: center;
       }
     }
@@ -102,34 +71,6 @@ import MobileHeaderActions from '@/components/MobileHeaderActions.astro';
 
       .title-wrapper {
         flex: 1;
-      }
-
-      /* One icon-button row: search, language and theme share the same size and outline. */
-      .header :global(button[data-open-modal]) {
-        display: grid;
-        place-items: center;
-        width: 2.1rem;
-        height: 2.1rem;
-        border: 1px solid var(--bt-border);
-        border-radius: 999px;
-        padding: 0;
-        background: var(--bt-surface);
-        color: var(--bt-muted);
-      }
-
-      .header :global(button[data-open-modal] svg) {
-        width: 1.05rem;
-        height: 1.05rem;
-      }
-
-      .header :global(button[data-open-modal]:hover) {
-        border-color: var(--bt-brand);
-        color: var(--bt-ink);
-      }
-
-      .header :global(button[data-open-modal]:focus-visible) {
-        outline: 2px solid var(--bt-brand);
-        outline-offset: 2px;
       }
 
       /* The docs mobile menu already carries language and theme controls. */

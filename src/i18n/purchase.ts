@@ -18,7 +18,7 @@ export interface PurchaseStrings {
   entry: { heroCta: string; footerLink: string };
   hero: { kicker: string; title: string; intro: string };
   price: { oneTime: string; cnyLabel: string; usdtLabel: string; note: string };
-  steps: { title: string; intro: string; items: readonly string[] };
+  steps: { title: string; items: readonly string[] };
   payment: {
     title: string;
     intro: string;
@@ -74,7 +74,6 @@ export interface PurchaseStrings {
   already: { title: string };
   errors: Record<OrderFailure, string>;
   terms: { title: string; items: readonly string[] };
-  privacy: { title: string; body: string };
   support: { title: string; body: string };
 }
 
@@ -98,28 +97,27 @@ export const purchaseStrings = {
     hero: {
       kicker: '许可',
       title: '一次买断，长期使用',
-      intro: '基础翻译免费；备份还原与站点规则写入需要一次性许可。人工审核后，许可邮件会发送到你的购买邮箱。',
+      intro: '核心功能免费；仅“备份还原、站点规则”需要一次性许可。',
     },
     price: {
-      oneTime: '一次性买断制许可，不会自动续费。',
+      oneTime: '一次性买断制许可，不用续费。',
       cnyLabel: '人民币',
       usdtLabel: 'USDT',
-      note: '请按页面显示的金额与网络转账。',
+      note: '参考了斐波那契数列，这个定价是合理的，您认可的话，更多赞助也可以，哈哈哈~',
     },
     steps: {
       title: '购买步骤',
-      intro: '整个过程无需注册账号。',
       items: [
-        '选择支付方式，按页面显示的金额付款；支付宝与微信的收款码不含金额，需要手动输入 {amount}。',
-        '付款后，在本页填写购买邮箱、支付方式与交易单号。',
-        '等待人工审核，通常需要 {hours} 小时；通过后会收到「许可已就绪」邮件。',
-        '在扩展的许可分区用同一邮箱获取验证码并激活。',
+        '选择支付方式，按定价或您的心情付款。',
+        '付款后，填写“邮箱、支付方式、交易单号”提交订单。',
+        '等待人工审核，我尽量 {hours} 小时内处理；通过后会收到邮件通知。',
+        '在扩展配置“许可”用邮箱获取验证码并激活。',
       ],
     },
     payment: {
       title: '支付方式',
-      intro: '任选一种支付方式；付款后回到本页提交订单。',
-      hint: '支付宝与微信的收款码不含金额，扫码后手动输入 {cny}；USDT 请转 {usdt}，并选择与收款码相同的网络，转错网络的资金无法找回。',
+      intro: '付款后辛苦您手动“提交订单”。 (因为是个人开发者，没法接入支付平台，只能手动档操作)',
+      hint: 'USDT 请选择与收款码相同的网络，转错网络的资金无法找回。',
       zoom: '放大{method}收款码',
       zoomHint: '点击收款码可单独放大显示，避免扫到旁边的码。',
       scan: {
@@ -199,16 +197,11 @@ export const purchaseStrings = {
     terms: {
       title: '购买须知',
       items: [
-        '这是一次性买断制的许可，不会自动续费。',
-        '许可绑定购买邮箱，最多允许 5 台设备同时激活；可以在扩展中停用设备，腾出设备名额。',
+        '许可绑定邮箱，最多允许 5 台设备同时激活。',
         '许可不会过期。',
-        '未激活的许可可联系支持邮箱退款；已激活的许可不支持退款。',
+        '不支持退款，请先使用体验，考虑好了再“赞助”。',
         '支付或激活遇到问题时，请联系支持邮箱 {email}。',
       ],
-    },
-    privacy: {
-      title: '订单数据与隐私',
-      body: '提交订单时，购买邮箱、售卖项、支付方式、交易单号与人机验证令牌会发送给译无界的许可服务，用于人工审核与发放许可。本页会加载 Cloudflare Turnstile 完成人机验证；订单数据不用于营销，也不会进入扩展。销售关闭时，本页不加载 Turnstile。',
     },
     support: {
       title: '需要帮助？',
@@ -234,28 +227,27 @@ export const purchaseStrings = {
     hero: {
       kicker: '授權',
       title: '一次買斷，長期使用',
-      intro: '基礎翻譯免費；備份還原與站點規則寫入需要一次性授權。人工審核後，授權郵件會寄到你的購買信箱。',
+      intro: '核心功能免費；僅「備份還原、站點規則」需要一次性授權。',
     },
     price: {
-      oneTime: '一次性買斷制授權，不會自動續訂。',
+      oneTime: '一次性買斷制授權，不用續訂。',
       cnyLabel: '人民幣',
       usdtLabel: 'USDT',
-      note: '請依頁面顯示的金額與網路轉帳。',
+      note: '參考了費波那契數列，這個定價是合理的，您認可的話，更多贊助也可以，哈哈哈~',
     },
     steps: {
       title: '購買步驟',
-      intro: '整個過程無需註冊帳號。',
       items: [
-        '選擇付款方式，依頁面顯示的金額付款；支付寶與微信的收款碼不含金額，需要手動輸入 {amount}。',
-        '付款後，在本頁填寫購買信箱、付款方式與交易單號。',
-        '等待人工審核，通常需要 {hours} 小時；通過後會收到「授權已就緒」郵件。',
-        '在擴充功能的授權分區用同一信箱取得驗證碼並啟用。',
+        '選擇付款方式，依定價或您的心情付款。',
+        '付款後，填寫「信箱、付款方式、交易單號」提交訂單。',
+        '等待人工審核，我盡量 {hours} 小時內處理；通過後會收到郵件通知。',
+        '在擴充功能設定「授權」用信箱取得驗證碼並啟用。',
       ],
     },
     payment: {
       title: '付款方式',
-      intro: '任選一種付款方式；付款後回到本頁提交訂單。',
-      hint: '支付寶與微信的收款碼不含金額，掃碼後手動輸入 {cny}；USDT 請轉 {usdt}，並選擇與收款碼相同的網路，轉錯網路的資金無法找回。',
+      intro: '付款後辛苦您手動「提交訂單」。（因為是個人開發者，沒法接入支付平台，只能手動操作）',
+      hint: 'USDT 請選擇與收款碼相同的網路，轉錯網路的資金無法找回。',
       zoom: '放大{method}收款碼',
       zoomHint: '點擊收款碼可單獨放大顯示，避免掃到旁邊的碼。',
       scan: {
@@ -335,16 +327,11 @@ export const purchaseStrings = {
     terms: {
       title: '購買須知',
       items: [
-        '這是一次性買斷制的授權，不會自動續訂。',
-        '授權綁定購買信箱，最多允許 5 台裝置同時啟用；可以在擴充功能中停用裝置，騰出裝置名額。',
+        '授權綁定信箱，最多允許 5 台裝置同時啟用。',
         '授權不會過期。',
-        '未啟用的授權可聯絡支援信箱退款；已啟用的授權不支援退款。',
+        '不支援退款，請先使用體驗，考慮好了再「贊助」。',
         '付款或啟用遇到問題時，請聯絡支援信箱 {email}。',
       ],
-    },
-    privacy: {
-      title: '訂單資料與隱私',
-      body: '提交訂單時，購買信箱、售賣項、付款方式、交易單號與人機驗證權杖會傳送給譯無界的授權服務，用於人工審核與發放授權。本頁會載入 Cloudflare Turnstile 完成人機驗證；訂單資料不用於行銷，也不會進入擴充功能。銷售關閉時，本頁不載入 Turnstile。',
     },
     support: {
       title: '需要協助？',
@@ -371,29 +358,28 @@ export const purchaseStrings = {
     hero: {
       kicker: 'License',
       title: 'Buy once, keep it for good',
-      intro:
-        'Basic translation is free. Backup/restore and writing site rules need a one-time license. After manual review, the license email goes to your purchase address.',
+      intro: 'Core features are free; only Backup & restore and Site rules require a one-time license.',
     },
     price: {
-      oneTime: 'A one-time purchase with no automatic renewal.',
+      oneTime: 'A one-time license with no renewals.',
       cnyLabel: 'CNY',
       usdtLabel: 'USDT',
-      note: 'Send the amount and use the network shown on this page.',
+      note: 'Inspired by the Fibonacci sequence—a fair price, and if you like it, extra sponsorship is welcome too, haha~',
     },
     steps: {
       title: 'How to buy',
-      intro: 'No account registration is needed.',
       items: [
-        'Choose a payment method and pay the amount shown. Alipay and WeChat QR codes carry no amount, so enter {amount} manually.',
-        'After paying, enter your purchase email, payment method and transaction number on this page.',
-        'Wait for manual review, usually within {hours} hours. You then receive the license-ready email.',
-        'Activate in the extension License section with the same email.',
+        'Choose a payment method and pay the listed price—or whatever feels right to you.',
+        'After paying, enter your email, payment method and transaction number to submit the order.',
+        'Wait for manual review—I will try to process it within {hours} hours, and you will receive an email once approved.',
+        'In the extension settings under License, request a verification code with your email and activate.',
       ],
     },
     payment: {
       title: 'Payment methods',
-      intro: 'Pick a payment method, then come back to this page to submit the order.',
-      hint: 'The Alipay and WeChat Pay codes carry no amount, so enter {cny} manually after scanning. For USDT, send {usdt} on the same network as the code; funds sent on the wrong network cannot be recovered.',
+      intro:
+        'After paying, please submit the order manually. (As an indie developer, I cannot integrate a payment gateway, so this runs manually.)',
+      hint: 'For USDT, use the same network as the QR code; funds sent on the wrong network cannot be recovered.',
       zoom: 'Enlarge the {method} code',
       zoomHint: "Click a code to show it on its own, larger, so your phone doesn't pick up the one next to it.",
       scan: {
@@ -477,16 +463,11 @@ export const purchaseStrings = {
     terms: {
       title: 'What you are buying',
       items: [
-        'A one-time license with no automatic renewal.',
-        'The license is bound to the purchase email and allows up to 5 simultaneous device activations. Deactivate a device to free a slot.',
+        'The license is bound to your email and allows up to 5 simultaneous device activations.',
         'The license does not expire.',
-        'Unactivated licenses can be refunded through support; activated licenses cannot.',
+        'No refunds—please try the extension first and only "sponsor" once you are sure.',
         'Contact support at {email} for payment or activation problems.',
       ],
-    },
-    privacy: {
-      title: 'Order data and privacy',
-      body: 'When you submit an order, your purchase email, offering, payment method, transaction number and human-verification token go to the Beyond Translate license service for manual review and license issuance. This page loads Cloudflare Turnstile for human verification. Order data is not used for marketing and does not enter the extension. When sales are closed, this page does not load Turnstile.',
     },
     support: {
       title: 'Need help?',

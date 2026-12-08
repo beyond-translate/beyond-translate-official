@@ -59,8 +59,8 @@ const methods = await Promise.all(
     }),
 );
 
-const steps = copy.steps.items.map((item) => fillTemplate(item, { amount: cnyPrice, hours: reviewHours }));
-const paymentHint = fillTemplate(copy.payment.hint, { cny: cnyPrice, usdt: usdtPrice });
+const steps = copy.steps.items.map((item) => fillTemplate(item, { hours: reviewHours }));
+const paymentHint = copy.payment.hint;
 const amountNote = fillTemplate(copy.form.amountNote, { amount: cnyPrice });
 const hasManualAmountMethod = methods.some((method) => method.manualAmount);
 const successReview = fillTemplate(copy.success.review, { hours: reviewHours });
@@ -78,7 +78,6 @@ const successReview = fillTemplate(copy.success.review, { hours: reviewHours });
           <li>{step}</li>
         ))}
       </ol>
-      <p class="bt-buy-steps-note">{copy.steps.intro}</p>
     </div>
 
     <aside class="bt-price-card" aria-label={copy.price.oneTime}>
@@ -384,21 +383,6 @@ const successReview = fillTemplate(copy.success.review, { hours: reviewHours });
     </ul>
   </section>
 
-  <section class="bt-buy-section" aria-labelledby="buy-policy-title">
-    <h2 id="buy-policy-title">{copy.privacy.title}</h2>
-    <div class="bt-info-grid">
-      <div class="bt-info-card">
-        <p>{copy.privacy.body}</p>
-      </div>
-      <div class="bt-info-card">
-        <h3>{copy.support.title}</h3>
-        <p>
-          <SupportEmail template={copy.support.body} email={supportEmail} />
-        </p>
-      </div>
-    </div>
-  </section>
-
   <script
     id="purchase-turnstile-script"
     is:inline
@@ -485,12 +469,6 @@ const successReview = fillTemplate(copy.success.review, { hours: reviewHours });
     color: var(--bt-brand);
     font-family: var(--bt-font-mono);
     font-weight: 600;
-  }
-
-  .bt-buy-steps-note {
-    margin: 0.8rem 0 0;
-    color: var(--bt-faint);
-    font-size: 0.8rem;
   }
 
   .bt-price-card {
@@ -1170,41 +1148,8 @@ const successReview = fillTemplate(copy.success.review, { hours: reviewHours });
     line-height: 1.7;
   }
 
-  .bt-info-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1rem;
-    margin-top: 1.2rem;
-  }
-
-  .bt-info-card {
-    border: 1px solid var(--bt-border);
-    border-radius: 1rem;
-    padding: 1.1rem 1.2rem;
-    background: var(--bt-surface);
-  }
-
-  .bt-info-card h3 {
-    margin: 0;
-    color: var(--bt-ink);
-    font-size: 1rem;
-    font-weight: 600;
-  }
-
-  .bt-info-card p {
-    margin: 0;
-    color: var(--bt-muted);
-    font-size: 0.88rem;
-    line-height: 1.7;
-  }
-
-  .bt-info-card h3 + p {
-    margin-top: 0.6rem;
-  }
-
   @media (max-width: 60rem) {
-    .bt-buy-hero,
-    .bt-info-grid {
+    .bt-buy-hero {
       grid-template-columns: minmax(0, 1fr);
     }
 

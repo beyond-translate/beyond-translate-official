@@ -21,28 +21,28 @@ export const purchase: PurchaseStrings = {
     kicker: 'Licença',
     title: 'Compre uma vez, use para sempre',
     intro:
-      'A tradução básica é gratuita. Backup/restauração e a gravação de regras por site exigem uma licença de compra única. Após a revisão manual, o e-mail da licença vai para o seu endereço de compra.',
+      'Os recursos principais são gratuitos; apenas Backup/restauração e Regras por site exigem uma licença única.',
   },
   price: {
-    oneTime: 'Compra única, sem renovação automática.',
+    oneTime: 'Licença de compra única, sem renovação.',
     cnyLabel: 'CNY',
     usdtLabel: 'USDT',
-    note: 'Envie o valor e use a rede mostrada nesta página.',
+    note: 'Inspirado na sequência de Fibonacci — um preço justo, e se você curtir, um apoio extra também é bem-vindo, haha~',
   },
   steps: {
     title: 'Como comprar',
-    intro: 'Não é preciso criar conta.',
     items: [
-      'Escolha uma forma de pagamento e pague o valor exibido. Os códigos QR do Alipay e do WeChat não incluem valor, então digite {amount} manualmente.',
-      'Depois de pagar, preencha nesta página o e-mail de compra, a forma de pagamento e o número da transação.',
-      'Aguarde a revisão manual, que normalmente leva até {hours} horas. Em seguida, você recebe o e-mail avisando que a licença está pronta.',
-      'Ative na seção Licença da extensão com o mesmo e-mail.',
+      'Escolha uma forma de pagamento e pague o valor indicado ou o quanto achar justo.',
+      'Depois de pagar, preencha e-mail, forma de pagamento e número da transação para enviar o pedido.',
+      'Aguarde a revisão manual — tento processar em até {hours} horas, e você receberá um e-mail quando for aprovado.',
+      'Nas configurações da extensão, em «Licença», peça o código de verificação com seu e-mail e ative.',
     ],
   },
   payment: {
     title: 'Formas de pagamento',
-    intro: 'Escolha uma forma de pagamento e volte a esta página para enviar o pedido.',
-    hint: 'Os códigos QR do Alipay e do WeChat Pay não incluem valor, então digite {cny} manualmente após escanear. Para USDT, envie {usdt} na mesma rede do código; fundos enviados na rede errada não podem ser recuperados.',
+    intro:
+      'Após pagar, envie o pedido manualmente. (Como desenvolvedor independente, não consigo integrar uma plataforma de pagamento, então o processo é manual.)',
+    hint: 'Para USDT, escolha a mesma rede do código QR; fundos enviados na rede errada não podem ser recuperados.',
     zoom: 'Ampliar o código {method}',
     zoomHint: 'Clique em um código para exibi-lo sozinho e maior, para que seu celular não leia o código ao lado.',
     scan: {
@@ -128,16 +128,11 @@ export const purchase: PurchaseStrings = {
   terms: {
     title: 'O que você está comprando',
     items: [
-      'Uma licença de compra única, sem renovação automática.',
-      'A licença é vinculada ao e-mail de compra e permite até 5 ativações simultâneas de dispositivos. Desative um dispositivo para liberar uma vaga.',
+      'A licença é vinculada ao seu e-mail e permite até 5 ativações simultâneas de dispositivos.',
       'A licença não expira.',
-      'Licenças não ativadas podem ser reembolsadas pelo suporte; licenças ativadas não podem.',
+      'Não há reembolso — experimente primeiro e só «patrocine» quando tiver certeza.',
       'Entre em contato com o suporte em {email} para problemas de pagamento ou ativação.',
     ],
-  },
-  privacy: {
-    title: 'Dados do pedido e privacidade',
-    body: 'Ao enviar um pedido, seu e-mail de compra, a oferta, a forma de pagamento, o número da transação e o token de verificação humana são enviados ao serviço de licenças do Beyond Translate para revisão manual e emissão da licença. Esta página carrega o Cloudflare Turnstile para a verificação humana. Os dados do pedido não são usados para marketing e não entram na extensão. Quando as vendas estão fechadas, esta página não carrega o Turnstile.',
   },
   support: {
     title: 'Precisa de ajuda?',

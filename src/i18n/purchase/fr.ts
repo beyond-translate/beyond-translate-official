@@ -21,28 +21,28 @@ export const purchase: PurchaseStrings = {
     kicker: 'Licence',
     title: 'Un seul achat, pour toujours',
     intro:
-      'La traduction de base est gratuite. La sauvegarde et la restauration, ainsi que l’écriture des règles par site, nécessitent une licence à paiement unique. Après un examen manuel, l’e-mail de licence est envoyé à votre adresse d’achat.',
+      'Les fonctions essentielles sont gratuites ; seules la sauvegarde/restauration et les règles par site nécessitent une licence unique.',
   },
   price: {
-    oneTime: 'Un achat unique, sans renouvellement automatique.',
+    oneTime: 'Licence à paiement unique, sans renouvellement.',
     cnyLabel: 'CNY',
     usdtLabel: 'USDT',
-    note: 'Envoyez le montant indiqué et utilisez le réseau affiché sur cette page.',
+    note: 'Inspiré de la suite de Fibonacci : un tarif raisonnable, et si le projet vous plaît, un soutien supplémentaire est aussi le bienvenu, haha~',
   },
   steps: {
     title: 'Comment acheter',
-    intro: 'Aucune création de compte n’est nécessaire.',
     items: [
-      'Choisissez un moyen de paiement et réglez le montant affiché. Les QR codes Alipay et WeChat ne comportent pas de montant : saisissez {amount} manuellement.',
-      'Après le paiement, renseignez sur cette page votre e-mail d’achat, le moyen de paiement et le numéro de transaction.',
-      'Attendez l’examen manuel, généralement sous {hours} heures. Vous recevrez ensuite l’e-mail confirmant que la licence est prête.',
-      'Activez ensuite la licence dans la section Licence de l’extension, avec le même e-mail.',
+      'Choisissez un moyen de paiement et réglez le tarif indiqué ou le montant qui vous convient.',
+      'Après le paiement, renseignez votre e-mail, le moyen de paiement et le numéro de transaction pour soumettre la commande.',
+      'Attendez l’examen manuel : je fais de mon mieux pour traiter sous {hours} heures, puis vous recevrez un e-mail de confirmation.',
+      'Dans les paramètres de l’extension, section « Licence », demandez un code de vérification avec votre e-mail et activez.',
     ],
   },
   payment: {
     title: 'Moyens de paiement',
-    intro: 'Choisissez un moyen de paiement, puis revenez sur cette page pour soumettre la commande.',
-    hint: 'Les codes Alipay et WeChat Pay ne comportent pas de montant : saisissez {cny} manuellement après avoir scanné. Pour USDT, envoyez {usdt} sur le même réseau que le code ; les fonds envoyés sur un mauvais réseau ne peuvent pas être récupérés.',
+    intro:
+      'Après le paiement, merci de soumettre la commande manuellement. (En tant que développeur indépendant, je ne peux pas intégrer de plateforme de paiement, tout passe donc en manuel.)',
+    hint: 'Pour USDT, utilisez le même réseau que le QR code ; les fonds envoyés sur un mauvais réseau ne peuvent pas être récupérés.',
     zoom: 'Agrandir le code {method}',
     zoomHint:
       'Cliquez sur un code pour l’afficher seul, en plus grand, afin que votre téléphone ne scanne pas celui d’à côté.',
@@ -132,16 +132,11 @@ export const purchase: PurchaseStrings = {
   terms: {
     title: 'Ce que vous achetez',
     items: [
-      'Une licence à paiement unique, sans renouvellement automatique.',
-      'La licence est liée à l’e-mail d’achat et permet jusqu’à 5 activations simultanées sur des appareils différents. Désactivez un appareil pour libérer une place.',
+      'La licence est liée à votre e-mail et permet jusqu’à 5 activations simultanées sur des appareils différents.',
       'La licence n’expire pas.',
-      'Les licences non activées peuvent être remboursées via l’assistance ; les licences activées ne le peuvent pas.',
+      'Aucun remboursement : essayez d’abord l’extension et ne « sponsorisez » qu’une fois convaincu.',
       'Contactez l’assistance à {email} pour tout problème de paiement ou d’activation.',
     ],
-  },
-  privacy: {
-    title: 'Données de commande et confidentialité',
-    body: 'Lorsque vous soumettez une commande, votre e-mail d’achat, l’offre, le moyen de paiement, le numéro de transaction et le jeton de vérification humaine sont envoyés au service de licence Beyond Translate pour l’examen manuel et la délivrance de la licence. Cette page charge Cloudflare Turnstile pour la vérification humaine. Les données de commande ne servent pas au marketing et n’entrent pas dans l’extension. Lorsque les ventes sont fermées, cette page ne charge pas Turnstile.',
   },
   support: {
     title: 'Besoin d’aide ?',

@@ -101,3 +101,9 @@ export function localizedPath(lang: string | undefined, path: string): string {
   const clean = path.replace(/^\/+/, '');
   return prefix ? `/${prefix}/${clean}` : `/${clean}`;
 }
+
+/** Screenshots page path for a language, without the Astro base. */
+export function languageScreenshots(lang: string | undefined): string {
+  const prefix = LANGUAGE_PREFIXES[siteLanguage(lang)];
+  return prefix ? `/${prefix}/screenshots/` : '/screenshots/';
+}

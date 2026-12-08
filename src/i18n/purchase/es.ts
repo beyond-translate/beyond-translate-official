@@ -21,28 +21,28 @@ export const purchase: PurchaseStrings = {
     kicker: 'Licencia',
     title: 'Compra una vez, úsala para siempre',
     intro:
-      'La traducción básica es gratuita. La copia de seguridad y la restauración, así como la escritura de reglas por sitio, necesitan una licencia única. Tras la revisión manual, el correo con la licencia se envía a tu dirección de compra.',
+      'Las funciones principales son gratuitas; solo Copia de seguridad/restauración y Reglas por sitio requieren una licencia única.',
   },
   price: {
-    oneTime: 'Una compra única, sin renovación automática.',
+    oneTime: 'Licencia de pago único, sin renovaciones.',
     cnyLabel: 'CNY',
     usdtLabel: 'USDT',
-    note: 'Envía el importe y usa la red que se indica en esta página.',
+    note: 'Inspirado en la sucesión de Fibonacci: un precio razonable, y si te convence, también se agradece un apoyo extra, jaja~',
   },
   steps: {
     title: 'Cómo comprar',
-    intro: 'No hace falta crear ninguna cuenta.',
     items: [
-      'Elige un método de pago y paga el importe indicado. Los códigos QR de Alipay y WeChat no incluyen importe, así que introduce {amount} manualmente.',
-      'Cuando hayas pagado, introduce en esta página tu correo de compra, el método de pago y el número de transacción.',
-      'Espera la revisión manual, que suele completarse en {hours} horas; después recibirás el correo de licencia lista.',
-      'Actívala en la sección Licencia de la extensión con el mismo correo.',
+      'Elige un método de pago y paga el precio indicado o lo que te parezca justo.',
+      'Tras pagar, introduce tu correo, método de pago y número de transacción para enviar el pedido.',
+      'Espera la revisión manual: intentaré procesarlo en {hours} horas y recibirás un correo cuando se apruebe.',
+      'En los ajustes de la extensión, abre «Licencia», solicita el código de verificación con tu correo y actívala.',
     ],
   },
   payment: {
     title: 'Métodos de pago',
-    intro: 'Elige un método de pago y vuelve a esta página para enviar el pedido.',
-    hint: 'Los códigos de Alipay y WeChat Pay no incluyen importe, así que introduce {cny} manualmente después de escanear. Para USDT, envía {usdt} en la misma red que el código; los fondos enviados por la red equivocada no se pueden recuperar.',
+    intro:
+      'Después de pagar, envía el pedido manualmente. (Al ser un desarrollador independiente no puedo integrar una pasarela de pago, así que funciona de forma manual.)',
+    hint: 'Para USDT, elige la misma red que la del código QR; los fondos enviados por la red equivocada no se pueden recuperar.',
     zoom: 'Ampliar el código de {method}',
     zoomHint: 'Haz clic en un código para verlo ampliado por separado y evitar que tu teléfono capture el de al lado.',
     scan: {
@@ -127,16 +127,11 @@ export const purchase: PurchaseStrings = {
   terms: {
     title: 'Qué estás comprando',
     items: [
-      'Una licencia única, sin renovación automática.',
-      'La licencia está vinculada al correo de compra y permite hasta 5 activaciones simultáneas de dispositivos. Puedes desactivar un dispositivo para liberar un espacio.',
+      'La licencia está vinculada a tu correo y permite hasta 5 activaciones simultáneas de dispositivos.',
       'La licencia no caduca.',
-      'Las licencias sin activar se pueden reembolsar a través de soporte; las activadas, no.',
+      'No se admiten reembolsos: pruébala primero y «patrocina» solo cuando estés seguro.',
       'Si tienes problemas de pago o activación, contacta con soporte en {email}.',
     ],
-  },
-  privacy: {
-    title: 'Datos del pedido y privacidad',
-    body: 'Cuando envías un pedido, tu correo de compra, el producto, el método de pago, el número de transacción y el token de verificación humana se envían al servicio de licencias de Beyond Translate para la revisión manual y la emisión de la licencia. Esta página carga Cloudflare Turnstile para la verificación humana. Los datos del pedido no se usan con fines de marketing ni pasan a la extensión. Cuando las ventas están cerradas, esta página no carga Turnstile.',
   },
   support: {
     title: '¿Necesitas ayuda?',

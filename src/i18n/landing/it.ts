@@ -4,7 +4,43 @@ export const landing: LandingStrings = {
   eyebrow: 'Selezione e pagina intera · Regole per sito · Il tuo motore',
   status: 'Disponibile su Chrome, Edge e Firefox.',
   stores: {
-    label: 'Installa dallo store del tuo browser',
+    label: 'Installa',
+  },
+  story: {
+    eyebrow: 'Beyond Translate, estensione di traduzione per browser',
+    title: 'Leggi tutto il web nella tua lingua.',
+    lead: 'Ho usato molte estensioni di traduzione, poche mi convincevano davvero. Alcune fanno pagare come extra il collegamento di un modello. Altre non hanno chiarito fornitori e servizi di modelli, e ti fanno configurare tutto più volte. Altre sono diventate app social o applicazioni enormi. Altre ancora si impongono: design manipolativo, registrazione o accesso obbligatori… Così non mi è rimasto che costruire una nuova estensione: bella, mirata, sicura, economica e gratuita.',
+    points: [
+      {
+        title: 'Collega qualsiasi modello',
+        body: 'Alcune estensioni bloccano l’accesso ai modelli dietro un upgrade. Non lo volevo.',
+      },
+      {
+        title: 'Una chiave, molti modelli',
+        body: 'Prova più modelli di un fornitore senza reinserire fornitore e credenziali.',
+      },
+      {
+        title: 'Archivio delle traduzioni',
+        body: 'Documentazione tecnica, standard e normative cambiano poco. Riaprendole risponde l’archivio delle traduzioni, con molto meno tempo e costi.',
+      },
+      {
+        title: 'Silenziosa, senza invadenza',
+        body: 'Niente promozioni, nessuna registrazione o accesso obbligatori. L’interazione non invade la pagina, l’interfaccia è pulita e le impostazioni sono organizzate in livelli logici.',
+      },
+      {
+        title: 'Privacy e sicurezza dei dati al primo posto',
+        body: 'Alcune estensioni di traduzione ragionano da « prodotto internet », con funzioni social, e alcune hanno perfino perso dati. Questa l’ho progettata con la sicurezza al primo posto: niente funzioni social, niente tracciamento tramite telemetria, impostazioni e dati sempre cifrati.',
+      },
+    ],
+    free: {
+      label: 'Gratis',
+      body: 'Traduzione della selezione, traduzione dell’intera pagina (completa, o solo il contenuto principale, senza menu e simili), modelli a tua scelta, quaderno del vocabolario, archivio delle traduzioni… le funzioni principali sono gratuite.',
+    },
+    paid: {
+      label: 'Acquisto una tantum',
+      body: 'Solo due funzioni sono a pagamento, a meno del prezzo di un caffè:',
+      items: ['Sincronizzare le impostazioni tra dispositivi e browser', 'Regole di sito « ostiche »'],
+    },
   },
   kickers: {
     features: 'Funzionalità',
@@ -163,9 +199,9 @@ export const landing: LandingStrings = {
       {
         title: 'Prodotto',
         links: [
-          { label: 'Funzionalità', href: '#features' },
-          { label: 'Privacy', href: '#privacy' },
-          { label: 'Motori', href: '#services' },
+          { label: 'Schermate', href: 'screenshots/' },
+          { label: 'Privacy', href: 'help/privacy/' },
+          { label: 'Feedback', href: 'https://github.com/beyond-translate/feedback/issues', external: true },
         ],
       },
       {
@@ -178,6 +214,6 @@ export const landing: LandingStrings = {
         ],
       },
     ],
-    legal: '© 2026 Beyond Translate · 译无界. Il codice sorgente del sito è open source con licenza MIT.',
+    legal: '© 2026 Beyond Translate · 译无界',
   },
 };

@@ -55,7 +55,6 @@ pnpm format:check && pnpm lint && pnpm check && pnpm test && pnpm build
 | `src/components/purchase/`                 | 购买页的关闭态、开启态、订单表单与支持邮箱片段                       |
 | `src/components/landing/`                  | 首页分区组件与纯 CSS 产品预览                                        |
 | `src/components/starlight/Hero.astro`      | 首页双栏 Hero 覆写，读取 frontmatter 的 `hero` 数据                  |
-| `src/components/starlight/EditLink.astro`  | 在回退页隐藏「编辑此页」，避免指向不存在的源文件                     |
 | `src/styles/theme.css`                     | Geist 字体、Starlight CSS 变量、品牌色与深浅色 token                 |
 | `public/`                                  | favicon、扩展图标、浏览器商店 Logo、OG 图与 `robots.txt`             |
 | `src/pages/buy.astro`                      | 十语购买页路由：根路径（英文）与九个语言前缀各一份                   |

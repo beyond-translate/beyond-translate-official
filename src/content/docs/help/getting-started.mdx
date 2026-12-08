@@ -15,7 +15,7 @@ import { storeUrls } from '@/config/stores';
 
 Select some text on any page and the Beyond Translate icon appears beside the selection. Click it and the translation panel opens in place.
 
-- With dictionary mode on, selecting a single word shows phonetics, parts of speech, senses, examples and etymology.
+- With dictionary mode on, selecting a single word shows phonetics, parts of speech, examples and etymology/roots/affixes.
 - Both the original and the translation can be read aloud and copied.
 - The quick-search row at the bottom opens Google, Forvo, Cambridge Dictionary, Dictionary.com or Wiktionary in a new tab. Enable, reorder or add custom entries under Settings › Selection › Quick search.
 
@@ -43,17 +43,19 @@ Settings is organized by section:
 - **General**: target language, interface language, theme and translation font.
 - **Selection**: trigger, icon position, panel size, dictionary mode and quick search.
 - **Full page**: default mode, scope and translation progress.
-- **Floating ball** and **Pre-translation**: two optional shortcuts.
+- **Floating ball**: show/hide and the disable button.
+- **Pretranslate**: the floating ball and toolbar entries, sensitivity and trigger timing.
 - **Translation services**: model providers and machine translation.
 - **Prompts**, **Site rules**, **Notebook**, **Page archive**, **Backup & restore**, and **License**.
 
 Every change is saved immediately.
 
-## Floating ball and pre-translation
+## Floating ball and Pretranslate
 
-The floating ball is an optional shortcut at the edge of the page, off by default. Once enabled, one click translates the page with the current site rules and another restores it. It can be dragged, and its position is shared across sites.
+- **Floating ball**: a shortcut for full-page translation at the edge of the page. Click it to translate or restore with the current site's settings. Drag it to snap to an edge; its position is remembered across sites. Toggle global visibility and the hover disable button under Settings › Floating ball, or override it per site in Site rules.
+- **Pretranslate**: caches the first screen's translation in the background before you start, so it appears faster when you click translate. Under Settings › Pretranslate, you can separately enable the floating ball trigger (desktop hover) and the toolbar trigger (opening the panel or hovering near the translate buttons).
 
-Pre-translation is also optional and off by default. When you approach the floating ball or open the toolbar panel, it fetches the first screen of translations in the background and stores them in the cache, so the first screen appears immediately when you start translating.
+Pretranslate calls your translation service, so it can consume quota even if you never translate the page.
 
 ## Next steps
 

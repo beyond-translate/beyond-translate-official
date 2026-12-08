@@ -1,0 +1,50 @@
+---
+import { purchasePath } from '@/i18n/purchase';
+import { docsPath, languageScreenshots } from '@/i18n/languages';
+import { getNav } from '@/i18n/nav';
+import { withBase } from '@/lib/url';
+
+const lang = Astro.locals.starlightRoute?.lang;
+const nav = getNav(lang);
+const links = [
+  { label: nav.purchase, href: withBase(purchasePath(lang)) },
+  { label: nav.screenshots, href: withBase(languageScreenshots(lang)) },
+  { label: nav.help, href: withBase(docsPath(lang, 'help/')) },
+];
+---
+
+<nav class="bt-header-nav" aria-label={nav.menu}>
+  {links.map((link) => (
+    <a href={link.href}>{link.label}</a>
+  ))}
+</nav>
+
+<style>
+  .bt-header-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 1.25rem;
+    padding-inline: 1rem;
+  }
+
+  .bt-header-nav a {
+    color: var(--bt-muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 150ms ease;
+  }
+
+  .bt-header-nav a:hover,
+  .bt-header-nav a:focus-visible {
+    color: var(--bt-ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bt-header-nav a {
+      transition: none;
+    }
+  }
+</style>

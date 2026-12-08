@@ -4,7 +4,43 @@ export const landing: LandingStrings = {
   eyebrow: 'Auswahl & ganze Seite · Website-Regeln · Deine eigene Engine',
   status: 'Verfügbar für Chrome, Edge und Firefox.',
   stores: {
-    label: 'Aus dem Store deines Browsers installieren',
+    label: 'Installieren',
+  },
+  story: {
+    eyebrow: 'Beyond Translate, Übersetzungs-Erweiterung für den Browser',
+    title: 'Das ganze Web in Ihrer Sprache lesen.',
+    lead: 'Ich habe viele Übersetzungs-Erweiterungen genutzt, nur wenige passten wirklich. Manche verlangen Aufpreis für die Modellanbindung. Manche haben Modellanbieter und Modelldienste nicht sauber getrennt, sodass man dasselbe immer wieder einrichtet. Manche sind zu Social-Apps oder riesigen Anwendungen geworden. Manche drängen sich auf: manipulatives Design, Zwang zur Registrierung oder Anmeldung … Also blieb mir nur, eine neue Erweiterung zu bauen: schön, fokussiert, sicher, sparsam und kostenlos.',
+    points: [
+      {
+        title: 'Jedes Modell anbindbar',
+        body: 'Manche Erweiterungen sperren die Modellanbindung hinter einem Upgrade. Das wollte ich nicht.',
+      },
+      {
+        title: 'Ein Schlüssel, viele Modelle',
+        body: 'Mehrere Modelle eines Anbieters ausprobieren, ohne Anbieter und Zugangsdaten neu einzutragen.',
+      },
+      {
+        title: 'Übersetzungsarchiv',
+        body: 'Technische Doku, Standards und Vorschriften ändern sich kaum. Beim erneuten Öffnen antwortet das Übersetzungsarchiv und spart viel Zeit und Kosten.',
+      },
+      {
+        title: 'Ruhig, ohne Aufdringlichkeit',
+        body: 'Keine Verkaufsangebote, keine Pflicht zu Registrierung oder Anmeldung. Die Bedienung drängt sich nicht auf, die Oberfläche ist schlicht, die Einstellungen sind logisch gegliedert.',
+      },
+      {
+        title: 'Datenschutz und Datensicherheit zuerst',
+        body: 'Manche Übersetzungs-Erweiterungen denken wie Internetprodukte: mit sozialen Funktionen, und einige haben sogar Daten verloren. Diese hier habe ich mit Sicherheit an erster Stelle entworfen: keine sozialen Funktionen, kein Telemetrie-Tracking, Einstellungen und Daten stets verschlüsselt.',
+      },
+    ],
+    free: {
+      label: 'Kostenlos',
+      body: 'Auswahlübersetzung, Ganzseitenübersetzung (komplett oder nur der Hauptinhalt, ohne Menüs u. Ä.), eigene Modelle, Vokabelheft, Übersetzungsarchiv … die Kernfunktionen sind kostenlos.',
+    },
+    paid: {
+      label: 'Einmalkauf',
+      body: 'Nur zwei Funktionen sind kostenpflichtig, für weniger als eine Tasse Kaffee:',
+      items: ['Einstellungen über Geräte und Browser hinweg synchronisieren', '„Sperrige“ Seitenregeln'],
+    },
   },
   kickers: {
     features: 'Funktionen',
@@ -163,9 +199,9 @@ export const landing: LandingStrings = {
       {
         title: 'Produkt',
         links: [
-          { label: 'Funktionen', href: '#features' },
-          { label: 'Datenschutz', href: '#privacy' },
-          { label: 'Engines', href: '#services' },
+          { label: 'Screenshots', href: 'screenshots/' },
+          { label: 'Datenschutz', href: 'help/privacy/' },
+          { label: 'Feedback', href: 'https://github.com/beyond-translate/feedback/issues', external: true },
         ],
       },
       {
@@ -178,6 +214,6 @@ export const landing: LandingStrings = {
         ],
       },
     ],
-    legal: '© 2026 Beyond Translate · 译无界. Der Quellcode dieser Website steht unter der MIT-Lizenz.',
+    legal: '© 2026 Beyond Translate · 译无界',
   },
 };

@@ -21,28 +21,28 @@ export const purchase: PurchaseStrings = {
     kicker: 'Licenza',
     title: 'Paghi una volta, la usi per sempre',
     intro:
-      "La traduzione di base è gratuita. Backup/ripristino e scrittura delle regole per sito richiedono una licenza una tantum. Dopo la verifica manuale, l'email con la licenza arriva al tuo indirizzo di acquisto.",
+      'Le funzioni principali sono gratuite; solo Backup/ripristino e Regole per sito richiedono una licenza una tantum.',
   },
   price: {
-    oneTime: 'Un acquisto una tantum, senza rinnovo automatico.',
+    oneTime: 'Licenza una tantum, senza rinnovi.',
     cnyLabel: 'CNY',
     usdtLabel: 'USDT',
-    note: "Invia l'importo e usa la rete indicata in questa pagina.",
+    note: 'Ispirato alla sequenza di Fibonacci: un prezzo onesto, e se ti piace il progetto, anche un supporto extra è benvenuto, haha~',
   },
   steps: {
     title: 'Come acquistare',
-    intro: 'Non serve registrare un account.',
     items: [
-      "Scegli un metodo di pagamento e paga l'importo indicato. I codici QR di Alipay e WeChat non contengono l'importo: inserisci {amount} manualmente.",
-      "Dopo il pagamento, inserisci in questa pagina l'email di acquisto, il metodo di pagamento e il numero di transazione.",
-      "Attendi la verifica manuale, di solito entro {hours} ore. Riceverai poi l'email di licenza pronta.",
-      "Attiva nella sezione Licenza dell'estensione con la stessa email.",
+      'Scegli un metodo di pagamento e paga il prezzo indicato o quanto ritieni giusto.',
+      "Dopo il pagamento, inserisci email, metodo di pagamento e numero di transazione per inviare l'ordine.",
+      'Attendi la verifica manuale: cercherò di elaborarla entro {hours} ore e riceverai una notifica via email una volta approvata.',
+      "Nelle impostazioni dell'estensione, sotto «Licenza», richiedi il codice di verifica con la tua email e attiva.",
     ],
   },
   payment: {
     title: 'Metodi di pagamento',
-    intro: "Scegli un metodo di pagamento, poi torna su questa pagina per inviare l'ordine.",
-    hint: "I codici di Alipay e WeChat Pay non contengono l'importo: inserisci {cny} manualmente dopo la scansione. Per USDT, invia {usdt} sulla stessa rete del codice; i fondi inviati sulla rete sbagliata non possono essere recuperati.",
+    intro:
+      "Dopo il pagamento, invia l'ordine manualmente. (Come sviluppatore indipendente non posso integrare una piattaforma di pagamento, quindi si gestisce manualmente.)",
+    hint: 'Per USDT scegli la stessa rete del codice QR; i fondi inviati sulla rete sbagliata non possono essere recuperati.',
     zoom: 'Ingrandisci il codice {method}',
     zoomHint: 'Tocca un codice per visualizzarlo da solo, più grande, così il telefono non inquadra quello accanto.',
     scan: {
@@ -129,16 +129,11 @@ export const purchase: PurchaseStrings = {
   terms: {
     title: 'Cosa stai acquistando',
     items: [
-      'Una licenza una tantum, senza rinnovo automatico.',
-      "La licenza è legata all'email di acquisto e consente l'attivazione simultanea su un massimo di 5 dispositivi. Disattiva un dispositivo per liberare un posto.",
+      "La licenza è legata alla tua email e consente l'attivazione simultanea su un massimo di 5 dispositivi.",
       'La licenza non scade.',
-      "Le licenze non attivate possono essere rimborsate tramite l'assistenza; quelle attivate no.",
+      "Nessun rimborso: prova prima l'estensione e «sponsorizza» solo quando ne sei convinto.",
       "Per problemi di pagamento o attivazione, contatta l'assistenza all'indirizzo {email}.",
     ],
-  },
-  privacy: {
-    title: 'Dati degli ordini e privacy',
-    body: "Quando invii un ordine, l'email di acquisto, l'offerta, il metodo di pagamento, il numero di transazione e il token di verifica umana vengono inviati al servizio di licenza Beyond Translate per la verifica manuale e l'emissione della licenza. Questa pagina carica Cloudflare Turnstile per la verifica umana. I dati degli ordini non vengono usati per marketing e non entrano nell'estensione. Quando le vendite sono chiuse, questa pagina non carica Turnstile.",
   },
   support: {
     title: 'Serve aiuto?',

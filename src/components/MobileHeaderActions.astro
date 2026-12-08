@@ -1,8 +1,12 @@
 ---
-import { Languages, Moon, Sun } from '@lucide/astro';
+import { Languages, Menu, Moon, Sun } from '@lucide/astro';
 
 import { getLanding } from '@/i18n/landing';
+import { getNav } from '@/i18n/nav';
+import { purchasePath } from '@/i18n/purchase';
 import {
+  docsPath,
+  languageScreenshots,
   LANGUAGE_LABELS,
   LANGUAGE_NAMES,
   LANGUAGE_PREFIXES,
@@ -15,6 +19,12 @@ import { withBase } from '@/lib/url';
 
 const routeLang = Astro.locals.starlightRoute?.lang;
 const current = siteLanguage(routeLang);
+const nav = getNav(current);
+const navLinks = [
+  { label: nav.purchase, href: withBase(purchasePath(current)) },
+  { label: nav.screenshots, href: withBase(languageScreenshots(current)) },
+  { label: nav.help, href: withBase(docsPath(current, 'help/')) },
+];
 const themeLabel = getLanding(current).tools.theme;
 const base = import.meta.env.BASE_URL;
 const pathname = Astro.url.pathname.startsWith(base) ? Astro.url.pathname.slice(base.length) : Astro.url.pathname;
@@ -29,6 +39,19 @@ const hrefFor = (language: SiteLanguage): string => {
 ---
 
 <div class="bt-mobile-actions">
+  <details class="bt-mobile-language bt-mobile-nav" data-bt-mobile-language-menu>
+    <summary aria-label={nav.menu}>
+      <Menu size={18} stroke-width={1.8} aria-hidden="true" />
+    </summary>
+    <ul>
+      {navLinks.map((link) => (
+        <li>
+          <a href={link.href}>{link.label}</a>
+        </li>
+      ))}
+    </ul>
+  </details>
+
   <details class="bt-mobile-language" data-bt-mobile-language-menu>
     <summary aria-label={LANGUAGE_LABELS[current]}>
       <Languages size={18} stroke-width={1.8} aria-hidden="true" />

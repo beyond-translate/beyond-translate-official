@@ -4,7 +4,43 @@ export const landing: LandingStrings = {
   eyebrow: '선택 번역·전체 페이지 번역 · 사이트 규칙 · 나만의 엔진',
   status: 'Chrome, Edge, Firefox에서 사용할 수 있습니다.',
   stores: {
-    label: '사용하는 브라우저의 스토어에서 설치하세요',
+    label: '설치',
+  },
+  story: {
+    eyebrow: 'Beyond Translate, 브라우저 번역 확장 프로그램',
+    title: '인터넷 전체를, 당신의 언어로.',
+    lead: '번역 확장 프로그램을 많이 써 봤지만, 손에 맞는 것은 거의 없었습니다. 모델 연결을 “부가 기능”으로 유료화하는 것, 모델 공급업체와 모델 서비스의 관계를 정리하지 못해 같은 설정을 반복하게 하는 것, 소셜 앱이나 대형 앱이 되어 버린 것, 유도형 디자인과 강제 가입·로그인처럼 상호작용이 침범하는 것…… 그래서 보기 좋고, 집중하고, 안전하고, 경제적이며, 무료인 브라우저 확장 프로그램을 직접 새로 만들 수밖에 없었습니다.',
+    points: [
+      {
+        title: '모델 연결에 제한 없음',
+        body: '직접 쓰는 모델을 “부가 기능”으로 제한하는 확장 프로그램이 있습니다. 저는 그러고 싶지 않았습니다.',
+      },
+      {
+        title: '키 하나로 여러 모델',
+        body: '한 공급업체의 여러 모델을, 공급업체와 인증을 다시 설정하지 않고 써 볼 수 있습니다.',
+      },
+      {
+        title: '번역 보관함',
+        body: '기술 문서, 표준 규격, 법규 문서는 안정적입니다. 다시 열면 번역 보관함을 사용해 시간과 비용을 크게 아낍니다.',
+      },
+      {
+        title: '조용하고, 방해하지 않음',
+        body: '서비스 홍보도, 강제 가입·로그인도 없습니다. 상호작용은 침범하지 않고, 화면은 간결하며, 설정은 논리적으로 계층화했습니다.',
+      },
+      {
+        title: '개인정보 보호와 데이터 보안을 중시',
+        body: '“인터넷 서비스” 식으로 소셜 기능을 넣고 데이터 유출 사고까지 낸 번역 확장 프로그램도 있습니다. 저는 이 확장 프로그램을 보안 우선으로 설계했습니다. 소셜 기능도, 원격 측정 추적도 없고, 설정과 데이터는 반드시 암호화합니다.',
+      },
+    ],
+    free: {
+      label: '무료',
+      body: '선택 번역, 전체 페이지 번역(전문 또는 메뉴 등을 제외한 본문만), 원하는 모델, 단어장, 번역 보관함…핵심 기능은 무료입니다.',
+    },
+    paid: {
+      label: '일회성 구매',
+      body: '유료 기능은 두 가지뿐이며, 커피 한 잔보다 저렴합니다:',
+      items: ['여러 기기와 브라우저 간 설정 동기화', '“까다로운” 사이트 규칙'],
+    },
   },
   kickers: {
     features: '기능',
@@ -162,9 +198,9 @@ export const landing: LandingStrings = {
       {
         title: '제품',
         links: [
-          { label: '기능', href: '#features' },
-          { label: '개인정보', href: '#privacy' },
-          { label: '엔진', href: '#services' },
+          { label: '스크린샷', href: 'screenshots/' },
+          { label: '개인정보', href: 'help/privacy/' },
+          { label: '피드백', href: 'https://github.com/beyond-translate/feedback/issues', external: true },
         ],
       },
       {
@@ -177,6 +213,6 @@ export const landing: LandingStrings = {
         ],
       },
     ],
-    legal: '© 2026 Beyond Translate · 译无界. 사이트 소스는 MIT 라이선스로 공개되어 있습니다.',
+    legal: '© 2026 Beyond Translate · 译无界',
   },
 };

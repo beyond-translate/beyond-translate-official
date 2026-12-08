@@ -3,7 +3,7 @@ title: Machine translation services
 description: The free Google and Bing endpoints, the four official cloud APIs, their credentials and where to configure them.
 ---
 
-> In most cases, machine translation services are faster, and their quality is good enough for everyday use. For reading, research and getting the gist of a page, start with machine translation; switch to a model provider when tone, terminology or long sentences need more care.
+> In most cases, machine translation services are faster, and their quality is good enough for everyday use. Compare them with LLM translation and pick the service that suits you best.
 
 Beyond Translate ships with two kinds of machine translation: free endpoints that work out of the box, and official cloud APIs that use credentials you apply for yourself. Neither uses prompts or produces dictionary entries.
 

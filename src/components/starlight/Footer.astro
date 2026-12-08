@@ -1,0 +1,11 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+
+import SiteFooter from '@/components/SiteFooter.astro';
+
+const { entry, lang } = Astro.locals.starlightRoute;
+const isSplash = entry.data.template === 'splash';
+const is404 = entry.id === '404' || entry.id.endsWith('/404');
+---
+
+{isSplash && !is404 ? <SiteFooter lang={lang} /> : <Default />}

@@ -95,7 +95,7 @@ describe('purchase copy', () => {
   it('has the same step and term counts in every language', () => {
     const reference = purchaseStrings['zh-CN'];
     expect(reference.steps.items).toHaveLength(4);
-    expect(reference.terms.items).toHaveLength(5);
+    expect(reference.terms.items).toHaveLength(4);
     for (const locale of LOCALES) {
       expect(purchaseStrings[locale].steps.items).toHaveLength(reference.steps.items.length);
       expect(purchaseStrings[locale].terms.items).toHaveLength(reference.terms.items.length);

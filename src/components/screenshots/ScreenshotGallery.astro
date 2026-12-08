@@ -1,0 +1,101 @@
+---
+import { screenshotCaption, screenshotFolder, screenshots } from '@/config/screenshots';
+import { getNav } from '@/i18n/nav';
+import { withBase } from '@/lib/url';
+
+interface Props {
+  lang?: string;
+}
+
+const { lang } = Astro.props;
+const nav = getNav(lang);
+const folder = screenshotFolder(lang);
+const items = screenshots.map((shot, index) => ({
+  src: withBase(`/screenshots/${folder}/${shot.file}`),
+  caption: screenshotCaption(shot, lang),
+  eager: index === 0,
+}));
+---
+
+<section class="bt-shots">
+  <ul class="bt-shot-grid">
+    {items.map((item) => (
+      <li>
+        <figure class="bt-shot">
+          <a
+            href={item.src}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${nav.gallery.open}: ${item.caption}`}
+          >
+            <img
+              src={item.src}
+              alt={item.caption}
+              width="2880"
+              height="1920"
+              loading={item.eager ? 'eager' : 'lazy'}
+              decoding="async"
+            />
+          </a>
+          <figcaption>{item.caption}</figcaption>
+        </figure>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .bt-shot-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .bt-shot {
+    display: grid;
+    gap: 0.7rem;
+    margin: 0;
+  }
+
+  .bt-shot a {
+    display: block;
+    overflow: hidden;
+    border: 1px solid var(--bt-border);
+    border-radius: 0.9rem;
+    background: var(--bt-surface);
+    box-shadow: var(--bt-shadow);
+    transition: border-color 150ms ease;
+  }
+
+  .bt-shot a:hover {
+    border-color: var(--bt-brand);
+  }
+
+  .bt-shot a:focus-visible {
+    outline: 2px solid var(--bt-brand);
+    outline-offset: 2px;
+  }
+
+  .bt-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+
+  .bt-shot figcaption {
+    color: var(--bt-muted);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bt-shot a {
+      transition: none;
+    }
+  }
+</style>

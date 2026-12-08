@@ -59,6 +59,14 @@ export interface LandingStrings {
   stores: {
     label: string;
   };
+  story: {
+    eyebrow: string;
+    title: string;
+    lead: string;
+    points: readonly { title: string; body: string }[];
+    free: { label: string; body: string };
+    paid: { label: string; body: string; items: readonly [string, string] };
+  };
   kickers: {
     features: string;
     services: string;
@@ -118,7 +126,34 @@ export const landingStrings = {
     eyebrow: '划词与整页翻译 · 站点规则 · 自选引擎',
     status: '已在 Chrome、Edge 与 Firefox 上架。',
     stores: {
-      label: '从浏览器商店安装',
+      label: '安装',
+    },
+    story: {
+      eyebrow: '译无界 \\ Beyond Translate，遥遥领先的浏览器翻译扩展',
+      title: '让整个互联网，读成你的语言。',
+      lead: '用过很多翻译扩展，没有几个真正称手的，有的把模型接入当“增值”收费，有的没理顺“模型厂商”与“模型服务”导致重复配置，有的做成了社交应用、大型应用，有的交互侵入（诱导性设计、强制注册或登录）…所以，我只能重新做一个“好看、专注、安全、经济，并且免费”的浏览器扩展。',
+      points: [
+        { title: '模型接入不设限', body: '有的扩展把模型接入当“增值”服务来限制，我不想这样。' },
+        { title: '一个 Key，多个模型', body: '体验一个厂商多个模型，不必再重配一遍厂商及认证。' },
+        {
+          title: '译文存档',
+          body: '技术文档、标准规范文档、法规文档，很稳定，再次打开直接用译文存档，非常省时，也省钱。',
+        },
+        { title: '安静，不打扰', body: '不推销服务，不强制注册或登录。交互不侵入，界面简洁，配置分层、条理清楚。' },
+        {
+          title: '注重隐私、数据安全',
+          body: '有的翻译扩展带着“互联网产品”思维，加入社交属性，甚至发生过数据泄漏事件。我设计的扩展，以安全为先，无社交功能，无遥测追踪，配置与数据强制加密。',
+        },
+      ],
+      free: {
+        label: '免费',
+        body: '划词翻译、整页翻译（全文，或仅主内容，跳过菜单等）、自选模型、生词本、译文存档…核心功能，免费。',
+      },
+      paid: {
+        label: '一次性订阅',
+        body: '只有两个功能收费，不到一杯咖啡的价格，学生和上班族都负担得起：',
+        items: ['多台设备、多个浏览器之间同步配置', '“难用”的站点规则'],
+      },
     },
     kickers: {
       features: '功能',
@@ -273,9 +308,9 @@ export const landingStrings = {
         {
           title: '产品',
           links: [
-            { label: '功能', href: '#features' },
-            { label: '隐私', href: '#privacy' },
-            { label: '翻译引擎', href: '#services' },
+            { label: '界面截图', href: 'screenshots/' },
+            { label: '隐私说明', href: 'help/privacy/' },
+            { label: '问题反馈', href: 'https://github.com/beyond-translate/feedback/issues', external: true },
           ],
         },
         {
@@ -288,14 +323,41 @@ export const landingStrings = {
           ],
         },
       ],
-      legal: '© 2026 译无界 · Beyond Translate。本站源码以 MIT 许可开源。',
+      legal: '© 2026 译无界 · Beyond Translate',
     },
   },
   'zh-Hant': {
     eyebrow: '劃詞與整頁翻譯 · 站點規則 · 自選引擎',
     status: '已在 Chrome、Edge 與 Firefox 上架。',
     stores: {
-      label: '從瀏覽器商店安裝',
+      label: '安裝',
+    },
+    story: {
+      eyebrow: '譯無界 \\ Beyond Translate，瀏覽器翻譯擴充功能',
+      title: '讓整個網際網路，讀成你的語言。',
+      lead: '用過很多翻譯擴充功能，沒有幾個真正稱手的，有的把模型接入當成「加值」收費，有的沒理順「模型廠商」與「模型服務」導致重複設定，有的做成了社交應用、大型應用，有的互動侵入（誘導性設計、強制註冊或登入）…所以，我只能重新做一個「好看、專注、安全、經濟，而且免費」的瀏覽器擴充功能。',
+      points: [
+        { title: '模型接入不設限', body: '有的擴充功能把模型接入當成「加值」服務來限制，我不想這樣。' },
+        { title: '一個 Key，多個模型', body: '體驗一個廠商多個模型，不必再重設一遍廠商及驗證。' },
+        {
+          title: '譯文存檔',
+          body: '技術文件、標準規範文件、法規文件很穩定，再次開啟直接用譯文存檔，非常省時，也省錢。',
+        },
+        { title: '安靜，不打擾', body: '不推銷服務，不強制註冊或登入。互動不侵入，介面簡潔，設定分層、條理清楚。' },
+        {
+          title: '注重隱私、資料安全',
+          body: '有的翻譯擴充功能帶著「網路產品」思維，加入社交屬性，甚至發生過資料外洩事件。我設計的擴充功能，以安全為先，無社交功能，無遙測追蹤，設定與資料強制加密。',
+        },
+      ],
+      free: {
+        label: '免費',
+        body: '劃詞翻譯、整頁翻譯（全文，或僅主內容，跳過選單等）、自選模型、生詞本、譯文存檔……核心功能，免費。',
+      },
+      paid: {
+        label: '一次性訂閱',
+        body: '只有兩個功能收費，不到一杯咖啡的價格：',
+        items: ['多台裝置、多個瀏覽器之間同步設定', '「難用」的網站規則'],
+      },
     },
     kickers: {
       features: '功能',
@@ -450,9 +512,9 @@ export const landingStrings = {
         {
           title: '產品',
           links: [
-            { label: '功能', href: '#features' },
-            { label: '隱私', href: '#privacy' },
-            { label: '翻譯引擎', href: '#services' },
+            { label: '介面截圖', href: 'screenshots/' },
+            { label: '隱私說明', href: 'help/privacy/' },
+            { label: '問題回報', href: 'https://github.com/beyond-translate/feedback/issues', external: true },
           ],
         },
         {
@@ -465,14 +527,47 @@ export const landingStrings = {
           ],
         },
       ],
-      legal: '© 2026 譯無界 · Beyond Translate。本站原始碼以 MIT 授權開源。',
+      legal: '© 2026 譯無界 · Beyond Translate',
     },
   },
   en: {
     eyebrow: 'Selection & full page · Site rules · Your own engine',
     status: 'Available on Chrome, Edge and Firefox.',
     stores: {
-      label: "Install from your browser's store",
+      label: 'Install',
+    },
+    story: {
+      eyebrow: 'Beyond Translate, a browser translation extension',
+      title: 'Read the whole web in your own language.',
+      lead: 'I have used many translation extensions and few felt right. Some charge extra to connect a model. Some never sorted out model vendors versus model services, so you configure the same thing again and again. Some turned into social apps or sprawling applications. Some intrude with their interactions: manipulative design, forced sign-up or login… So I had no choice but to build a new browser extension: beautiful, focused, secure, economical, and free.',
+      points: [
+        { title: 'Bring any model', body: 'Some extensions lock model access behind an upgrade. I did not want that.' },
+        {
+          title: 'One key, many models',
+          body: 'Try many models from one vendor without re-entering the vendor and its credentials.',
+        },
+        {
+          title: 'Translation archive',
+          body: 'Technical docs, standards and regulations are stable. Reopen them and the translation archive answers, saving a lot of time and money.',
+        },
+        {
+          title: 'Quiet and unobtrusive',
+          body: 'No upsells, no forced sign-up or login. Interactions never intrude, the interface is clean, and settings are layered logically.',
+        },
+        {
+          title: 'Privacy and data security come first',
+          body: 'Some translation extensions think like internet products: they add social features, and a few have leaked data. I design this one security first: no social features, no telemetry tracking, and settings and data are always encrypted.',
+        },
+      ],
+      free: {
+        label: 'Free',
+        body: 'Selection translation, full-page translation (the whole page, or just the main content, skipping menus and the like), your own models, the notebook, the translation archive… the core features are free.',
+      },
+      paid: {
+        label: 'One-time purchase',
+        body: 'Only two features are paid, for less than the price of a coffee:',
+        items: ['Syncing settings across devices and browsers', '"Tricky" site rules'],
+      },
     },
     kickers: {
       features: 'Features',
@@ -632,9 +727,9 @@ export const landingStrings = {
         {
           title: 'Product',
           links: [
-            { label: 'Features', href: '#features' },
-            { label: 'Privacy', href: '#privacy' },
-            { label: 'Engines', href: '#services' },
+            { label: 'Screenshots', href: 'screenshots/' },
+            { label: 'Privacy', href: 'help/privacy/' },
+            { label: 'Feedback', href: 'https://github.com/beyond-translate/feedback/issues', external: true },
           ],
         },
         {
@@ -647,7 +742,7 @@ export const landingStrings = {
           ],
         },
       ],
-      legal: '© 2026 Beyond Translate · 译无界. Site source is open under the MIT license.',
+      legal: '© 2026 Beyond Translate · 译无界',
     },
   },
   ja,

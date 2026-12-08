@@ -21,28 +21,28 @@ export const purchase: PurchaseStrings = {
     kicker: 'Lizenz',
     title: 'Einmal kaufen, dauerhaft nutzen',
     intro:
-      'Die Basisübersetzung ist kostenlos. Für Backup/Wiederherstellung und das Schreiben von Website-Regeln ist eine einmalige Lizenz nötig. Nach manueller Prüfung geht die Lizenz-E-Mail an deine Kaufadresse.',
+      'Die Kernfunktionen sind kostenlos; nur für Backup & Wiederherstellung sowie Website-Regeln ist eine einmalige Lizenz nötig.',
   },
   price: {
-    oneTime: 'Einmaliger Kauf ohne automatische Verlängerung.',
+    oneTime: 'Einmalige Lizenz ohne Verlängerung.',
     cnyLabel: 'CNY',
     usdtLabel: 'USDT',
-    note: 'Sende den angezeigten Betrag und nutze das auf dieser Seite angegebene Netzwerk.',
+    note: 'Inspiriert von der Fibonacci-Folge – ein fairer Preis; wenn dir die Erweiterung gefällt, ist auch eine größere Unterstützung willkommen, haha~',
   },
   steps: {
     title: 'So kaufst du',
-    intro: 'Eine Registrierung ist nicht nötig.',
     items: [
-      'Wähle eine Zahlungsmethode und zahle den angezeigten Betrag. Die QR-Codes von Alipay und WeChat enthalten keinen Betrag, gib {amount} also manuell ein.',
-      'Trage nach der Zahlung auf dieser Seite deine Kauf-E-Mail, die Zahlungsmethode und die Transaktionsnummer ein.',
-      'Warte auf die manuelle Prüfung, in der Regel innerhalb von {hours} Stunden. Danach erhältst du die E-Mail „Lizenz bereit“.',
-      'Aktiviere die Lizenz dann im Lizenzbereich der Erweiterung mit derselben E-Mail.',
+      'Wähle eine Zahlungsmethode und zahle den angegebenen Preis oder so viel, wie es dir wert ist.',
+      'Gib nach der Zahlung deine E-Mail, Zahlungsmethode und Transaktionsnummer ein, um die Bestellung abzuschicken.',
+      'Warte auf die manuelle Prüfung – ich bemühe mich, sie innerhalb von {hours} Stunden zu bearbeiten; nach der Freigabe erhältst du eine E-Mail.',
+      'Fordere in den Einstellungen der Erweiterung unter „Lizenz“ mit deiner E-Mail einen Bestätigungscode an und aktiviere die Lizenz.',
     ],
   },
   payment: {
     title: 'Zahlungsmethoden',
-    intro: 'Wähle eine Zahlungsmethode und kehre danach zu dieser Seite zurück, um die Bestellung abzuschicken.',
-    hint: 'Die QR-Codes von Alipay und WeChat Pay enthalten keinen Betrag, gib {cny} nach dem Scannen manuell ein. Für USDT sende {usdt} im selben Netzwerk wie der Code; auf dem falschen Netzwerk gesendete Beträge können nicht wiederhergestellt werden.',
+    intro:
+      'Bitte sende die Bestellung nach der Zahlung manuell ab. (Als unabhängiger Entwickler kann ich keine Zahlungsplattform anbinden, daher läuft das manuell.)',
+    hint: 'Wähle für USDT dasselbe Netzwerk wie beim QR-Code; über das falsche Netzwerk gesendete Beträge können nicht wiederhergestellt werden.',
     zoom: '{method}-Code vergrößern',
     zoomHint:
       'Klicke auf einen Code, um ihn einzeln und größer anzuzeigen, damit dein Handy nicht den benachbarten Code erfasst.',
@@ -130,16 +130,11 @@ export const purchase: PurchaseStrings = {
   terms: {
     title: 'Was du kaufst',
     items: [
-      'Eine einmalige Lizenz ohne automatische Verlängerung.',
-      'Die Lizenz ist an die Kauf-E-Mail gebunden und erlaubt bis zu 5 gleichzeitige Geräteaktivierungen. Deaktiviere ein Gerät, um einen Platz freizugeben.',
+      'Die Lizenz ist an deine E-Mail gebunden und erlaubt bis zu 5 gleichzeitige Geräteaktivierungen.',
       'Die Lizenz läuft nicht ab.',
-      'Nicht aktivierte Lizenzen können über den Support erstattet werden; aktivierte Lizenzen sind von der Erstattung ausgeschlossen.',
+      'Keine Erstattung – probiere die Erweiterung bitte zuerst aus und „sponsere“ erst, wenn du sicher bist.',
       'Wende dich bei Zahlungs- oder Aktivierungsproblemen an {email}.',
     ],
-  },
-  privacy: {
-    title: 'Bestelldaten und Datenschutz',
-    body: 'Wenn du eine Bestellung abschickst, werden deine Kauf-E-Mail, das Angebot, die Zahlungsmethode, die Transaktionsnummer und das Token zur menschlichen Überprüfung an den Lizenzdienst von Beyond Translate übermittelt, um die Bestellung manuell zu prüfen und die Lizenz auszustellen. Diese Seite lädt Cloudflare Turnstile für die menschliche Überprüfung. Bestelldaten werden nicht für Marketing verwendet und gelangen nicht in die Erweiterung. Ist der Verkauf geschlossen, lädt diese Seite Turnstile nicht.',
   },
   support: {
     title: 'Brauchst du Hilfe?',

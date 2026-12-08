@@ -6,8 +6,6 @@ import starlightLinksValidator from 'starlight-links-validator';
 
 const site = 'https://beyond-translate.xinlu.ink';
 const base = '/';
-const repository = 'https://github.com/beyond-translate/beyond-translate-official';
-const feedback = 'https://github.com/beyond-translate/feedback/issues';
 const ogImage = new URL(`${base}og-image.png`, site).href;
 
 // Runs before paint in every Starlight page. A manual choice wins; otherwise the browser language
@@ -115,13 +113,12 @@ export default defineConfig({
         alt: 'Beyond Translate',
       },
       favicon: '/favicon.svg',
-      social: [{ icon: 'comment', label: 'Feedback', href: feedback }],
-      editLink: { baseUrl: `${repository}/edit/main/` },
       customCss: ['./src/styles/theme.css'],
       components: {
         Hero: './src/components/starlight/Hero.astro',
         Header: './src/components/starlight/Header.astro',
-        EditLink: './src/components/starlight/EditLink.astro',
+        Footer: './src/components/starlight/Footer.astro',
+        ThemeSelect: './src/components/starlight/ThemeSelect.astro',
       },
       credits: false,
       plugins: [
@@ -130,7 +127,7 @@ export default defineConfig({
           errorOnInvalidHashes: false,
           errorOnFallbackPages: false,
           // Custom Astro pages are outside Starlight's content graph.
-          exclude: ({ link }) => /(^|\/)(?:zh-cn\/|zh-hant\/)?buy\/?$/.test(link),
+          exclude: ({ link }) => /(^|\/)(?:zh-cn\/|zh-hant\/)?(?:buy|screenshots)\/?$/.test(link),
         }),
       ],
       sidebar: [
