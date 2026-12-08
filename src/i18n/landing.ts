@@ -117,6 +117,7 @@ export interface LandingStrings {
     tagline: string;
     navLabel: string;
     groups: readonly FooterGroup[];
+    projectsTitle: string;
     legal: string;
   };
 }
@@ -323,6 +324,7 @@ export const landingStrings = {
           ],
         },
       ],
+      projectsTitle: '更多作品',
       legal: '© 2026 译无界 · Beyond Translate',
     },
   },
@@ -527,6 +529,7 @@ export const landingStrings = {
           ],
         },
       ],
+      projectsTitle: '更多作品',
       legal: '© 2026 譯無界 · Beyond Translate',
     },
   },
@@ -742,6 +745,7 @@ export const landingStrings = {
           ],
         },
       ],
+      projectsTitle: 'More projects',
       legal: '© 2026 Beyond Translate · 译无界',
     },
   },

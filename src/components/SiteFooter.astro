@@ -1,5 +1,6 @@
 ---
 import iconUrl from '@/assets/icon.svg';
+import { relatedProjects } from '@/config/projects';
 import { purchaseConfig } from '@/config/purchase';
 import { getLanding } from '@/i18n/landing';
 import { docsPath } from '@/i18n/languages';
@@ -16,13 +17,21 @@ const purchase = getPurchaseStrings(lang);
 const iconSrc = typeof iconUrl === 'string' ? iconUrl : iconUrl.src;
 
 // The first group is the product group in every language; the purchase link joins it only while sales are open.
-const groups = purchaseConfig.enabled
+const baseGroups = purchaseConfig.enabled
   ? copy.footer.groups.map((group, index) =>
       index === 0
         ? { ...group, links: [{ label: purchase.entry.footerLink, href: purchasePath(lang) }, ...group.links] }
         : group,
     )
   : copy.footer.groups;
+
+const groups = [
+  ...baseGroups,
+  {
+    title: copy.footer.projectsTitle,
+    links: relatedProjects.map((project) => ({ ...project, external: true })),
+  },
+];
 ---
 
 <footer class="not-content bt-site-footer">
@@ -129,8 +138,8 @@ const groups = purchaseConfig.enabled
 
   .bt-footer-top {
     display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr);
-    gap: 2rem 4rem;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.65fr);
+    gap: 2rem 3.5rem;
   }
 
   .bt-footer-brand {
@@ -177,7 +186,7 @@ const groups = purchaseConfig.enabled
 
   .bt-footer-nav {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem;
   }
 

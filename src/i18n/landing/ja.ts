@@ -213,6 +213,7 @@ export const landing: LandingStrings = {
         ],
       },
     ],
+    projectsTitle: 'その他の作品',
     legal: '© 2026 Beyond Translate · 译无界',
   },
 };
