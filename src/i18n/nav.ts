@@ -5,6 +5,7 @@ import { siteLanguage, type SiteLanguage } from './languages';
 export interface NavStrings {
   purchase: string;
   screenshots: string;
+  alternatives: string;
   help: string;
   menu: string;
   gallery: { kicker: string; heading: string; intro: string; open: string };
@@ -14,6 +15,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   en: {
     purchase: 'Buy license',
     screenshots: 'Screenshots',
+    alternatives: 'Alternatives',
     help: 'Help center',
     menu: 'Menu',
     gallery: {
@@ -26,6 +28,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   'zh-CN': {
     purchase: '购买许可',
     screenshots: 'Screenshots',
+    alternatives: '相似扩展',
     help: '帮助中心',
     menu: '菜单',
     gallery: {
@@ -38,6 +41,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   'zh-Hant': {
     purchase: '購買許可',
     screenshots: 'Screenshots',
+    alternatives: '相似擴充功能',
     help: '說明中心',
     menu: '選單',
     gallery: {
@@ -50,6 +54,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   ja: {
     purchase: 'ライセンス購入',
     screenshots: 'Screenshots',
+    alternatives: '類似拡張機能',
     help: 'ヘルプセンター',
     menu: 'メニュー',
     gallery: {
@@ -62,6 +67,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   ko: {
     purchase: '라이선스 구매',
     screenshots: 'Screenshots',
+    alternatives: '유사 확장 프로그램',
     help: '도움말 센터',
     menu: '메뉴',
     gallery: {
@@ -74,6 +80,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   de: {
     purchase: 'Lizenz kaufen',
     screenshots: 'Screenshots',
+    alternatives: 'Alternativen',
     help: 'Hilfe-Center',
     menu: 'Menü',
     gallery: {
@@ -86,6 +93,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   fr: {
     purchase: 'Acheter la licence',
     screenshots: 'Screenshots',
+    alternatives: 'Alternatives',
     help: "Centre d'aide",
     menu: 'Menu',
     gallery: {
@@ -98,6 +106,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   it: {
     purchase: 'Acquista licenza',
     screenshots: 'Screenshots',
+    alternatives: 'Alternative',
     help: 'Centro assistenza',
     menu: 'Menu',
     gallery: {
@@ -110,6 +119,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   es: {
     purchase: 'Comprar licencia',
     screenshots: 'Screenshots',
+    alternatives: 'Alternativas',
     help: 'Centro de ayuda',
     menu: 'Menú',
     gallery: {
@@ -122,6 +132,7 @@ export const navStrings: Record<SiteLanguage, NavStrings> = {
   pt: {
     purchase: 'Comprar licença',
     screenshots: 'Screenshots',
+    alternatives: 'Alternativas',
     help: 'Central de ajuda',
     menu: 'Menu',
     gallery: {

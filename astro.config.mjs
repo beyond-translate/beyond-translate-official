@@ -158,7 +158,7 @@ export default defineConfig({
         {
           label: 'More',
           translations: { 'zh-CN': '其他', 'zh-TW': '其他' },
-          items: [{ slug: 'help/faq' }, { slug: 'help/privacy' }],
+          items: [{ slug: 'help/faq' }, { slug: 'help/alternatives' }, { slug: 'help/privacy' }],
         },
       ],
       head: [

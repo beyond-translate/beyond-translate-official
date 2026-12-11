@@ -23,6 +23,7 @@ const nav = getNav(current);
 const navLinks = [
   { label: nav.purchase, href: withBase(purchasePath(current)) },
   { label: nav.screenshots, href: withBase(languageScreenshots(current)) },
+  { label: nav.alternatives, href: withBase(docsPath(current, 'help/alternatives/')) },
   { label: nav.help, href: withBase(docsPath(current, 'help/')) },
 ];
 const themeLabel = getLanding(current).tools.theme;
